@@ -19,7 +19,6 @@ Nurken, SE-2536. Reviewer: Sherkhan.
 | 4   | Bank edge cases      | Passed | Everything passed with no errors, and the code looks clean and works as expected. |
 
 - The clearest name, and why: ListAvailableBooks - clearly states what books the function returns.
-- The least clear name, and why: ListAvailableBooks - clearly states what books the function returns.
 
 #### Requirements sweep
 
@@ -68,7 +67,7 @@ Nothing found in class.
 | The exact error message when you borrow a book that does not exist.            | book not found             | ✓      |
 | Which of your BankAccount methods have a pointer receiver?                     | Deposit and Withdraw       | ✓      |
 | How does your Shapes loop print the type name (Rectangle, Circle…)?            | Type switch                | ✓      |
-| Key type and value type of the map in Company.                                 | map[string]Employee        | ✓      |
+| Key type and value type of the map in Company.                                 | map[uint64]Employee        | ✓      |
 
 ### To revise before the Defence Quiz
 
@@ -76,4 +75,4 @@ Nothing found in class.
 
 ### What I changed after the checkpoint
 
-(Write it here after you fix things, then commit.)
+Removed duplicate name note,and aligned Company map type to map[uint64]Employee.
